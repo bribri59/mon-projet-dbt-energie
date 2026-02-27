@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: fct_analyse_energie_hdf
+    columns:
+      - name: date_obs
+        tests:
+          - not_null
+      - name: consommation_mw
+        tests:
+          - not_null

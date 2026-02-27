@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: raw_energy_source
+    database: mon-projet-data-energie
+    schema: raw_energy
+    tables:
+      - name: energy_hdf_raw
